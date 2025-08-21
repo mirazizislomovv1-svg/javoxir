@@ -1,0 +1,55 @@
+main .s4 {
+    gap: 0, 0;
+
+}
+
+main .s4 .kartalar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+main .s4 .kartalar{
+display: flex;
+justify-content: space-between;
+align-items: center;
+text-align: center;
+color: white;
+}
+
+
+main.s4 h1{
+    color: white;
+    font-size: 45px;
+    text-align: center;
+}
+
+main .s4  .kartalar img{
+    margin-bottom: 20px;
+
+}
+
+
+main .s4 .kartalar p{
+    color: #FBFAF7;
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+main .s4{
+    background-color: #163A24;
+    padding: 50px 130px;
+}
+
+
+main .s7 {
+    background-color: #F2EFE6;
+}
+
+main .s8 {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
